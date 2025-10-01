@@ -3,7 +3,7 @@
 ### 4.0.2 2025-10-01
 * Added LoopProcessor to TemplateProcessor for processing of multiple elements in an email or similar. 
 
-### Example
+Example
 
 You have a template string like this:  
 `{loop:yourCollection:your string, where you replace name - yourCollection.name, and some value - yourCollection.value}`
