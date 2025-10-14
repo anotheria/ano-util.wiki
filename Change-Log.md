@@ -1,5 +1,8 @@
 ## Change log
 
+### 4.0.3 2025-10-14
+* Downgraded version of bouncycastle to 1.68 because 1.70 was creating incompatibilities with existing encrypted tokens. 
+
 ### 4.0.2 2025-10-01
 * Added LoopProcessor to TemplateProcessor for processing of multiple elements in an email or similar. 
 
