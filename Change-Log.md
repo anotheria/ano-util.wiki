@@ -1,5 +1,12 @@
 ## Change log
 
+### 4.0.4 2026-05-30
+ - Security: Replaced deprecated bcprov-jdk15on:1.68 with bcprov-jdk18on:1.84, resolving 5 CVEs (LDAP injection, Marvin attack, DoS, DNS poisoning, certificate
+  parsing). Byte-level cipher output is unchanged — existing encrypted data remains compatible.
+  - CI: Upgraded CodeQL action from v2 to v3; added develop branch to CodeQL workflow triggers.
+
+
+
 ### 4.0.3 2025-10-14
 * Downgraded version of bouncycastle to 1.68 because 1.70 was creating incompatibilities with existing encrypted tokens. 
 
