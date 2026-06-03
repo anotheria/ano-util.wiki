@@ -1,5 +1,8 @@
 ## Change log
 
+### 4.0.5 (upcoming)
+ - Fix: CryptTool now accepts Blowfish keys longer than 56 bytes (448 bits). BouncyCastle post-1.68 introduced a strict key-length guard that rejected keys previously accepted by BC 1.68, breaking decryption of existing data encrypted with long keys. Fixed by bundling LegacyBlowfishEngine (BC 1.80 source, MIT licence) with the guard removed, preserving the original key-cycling behaviour.
+
 ### 4.0.4 2026-05-30
  - Security: Replaced deprecated bcprov-jdk15on:1.68 with bcprov-jdk18on:1.84, resolving 5 CVEs (LDAP injection, Marvin attack, DoS, DNS poisoning, certificate
   parsing). Byte-level cipher output is unchanged — existing encrypted data remains compatible.
