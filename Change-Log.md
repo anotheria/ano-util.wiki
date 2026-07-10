@@ -1,5 +1,8 @@
 ## Change log
 
+### 4.0.6 2026-07-10
+- Dependency update for jackson-databind
+
 ### 4.0.5 2026-06-03
  - Fix: CryptTool now accepts Blowfish keys longer than 56 bytes (448 bits). BouncyCastle post-1.68 introduced a strict key-length guard that rejected keys previously accepted by BC 1.68, breaking decryption of existing data encrypted with long keys. Fixed by bundling LegacyBlowfishEngine (BC 1.80 source, MIT licence) with the guard removed, preserving the original key-cycling behaviour.
 
